@@ -1,0 +1,1 @@
+Welcome to the fluocell wiki! The fluocell package can be downloaded from its github homepage by clicking the button "clone or download" to download the whole folder. And then the user's guide can be found in the folder "fluocell/doc/". 
